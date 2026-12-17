@@ -1,0 +1,309 @@
+{
+  "executedAt": "2026-12-17T13:42:51.778Z",
+  "datasetVersion": "1.0.0",
+  "sampleCount": 30,
+  "metrics": {
+    "documentFieldExtractionAccuracy": 1,
+    "errorDetectionPrecision": 1,
+    "errorDetectionRecall": 1,
+    "errorDetectionF1": 1,
+    "truePositives": 22,
+    "falsePositives": 0,
+    "falseNegatives": 0,
+    "meanValidationLatencyMs": 0.13
+  },
+  "samples": [
+    {
+      "sampleId": "cert-01",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-02",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-03",
+      "expectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "detectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "levenshteinSimilarity": 0.2222,
+      "qualityScore": 76
+    },
+    {
+      "sampleId": "cert-04",
+      "expectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "detectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-05",
+      "expectedErrors": [
+        "Blurry / Low Resolution Scan"
+      ],
+      "detectedErrors": [
+        "Blurry / Low Resolution Scan"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 66
+    },
+    {
+      "sampleId": "cert-06",
+      "expectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-07",
+      "expectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-08",
+      "expectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "detectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 81
+    },
+    {
+      "sampleId": "cert-09",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-10",
+      "expectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "detectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "levenshteinSimilarity": 0.3333,
+      "qualityScore": 76
+    },
+    {
+      "sampleId": "cert-11",
+      "expectedErrors": [
+        "Blurry / Low Resolution Scan",
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Blurry / Low Resolution Scan",
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 44
+    },
+    {
+      "sampleId": "cert-12",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-13",
+      "expectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "detectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-14",
+      "expectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-15",
+      "expectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "detectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 81
+    },
+    {
+      "sampleId": "cert-16",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-17",
+      "expectedErrors": [
+        "Blurry / Low Resolution Scan",
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Blurry / Low Resolution Scan",
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 44
+    },
+    {
+      "sampleId": "cert-18",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-19",
+      "expectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "detectedErrors": [
+        "Name Mismatch With Application Profile"
+      ],
+      "levenshteinSimilarity": 0.1765,
+      "qualityScore": 76
+    },
+    {
+      "sampleId": "cert-20",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-21",
+      "expectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-22",
+      "expectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "detectedErrors": [
+        "Cross-Document Inconsistency"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 81
+    },
+    {
+      "sampleId": "cert-23",
+      "expectedErrors": [
+        "Blurry / Low Resolution Scan"
+      ],
+      "detectedErrors": [
+        "Blurry / Low Resolution Scan"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 66
+    },
+    {
+      "sampleId": "cert-24",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-25",
+      "expectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "detectedErrors": [
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-26",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-27",
+      "expectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "detectedErrors": [
+        "Missing Statutory Signature or Seal"
+      ],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 74
+    },
+    {
+      "sampleId": "cert-28",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    },
+    {
+      "sampleId": "cert-29",
+      "expectedErrors": [
+        "Name Mismatch With Application Profile",
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "detectedErrors": [
+        "Name Mismatch With Application Profile",
+        "Date of Birth (DOB) Mismatch"
+      ],
+      "levenshteinSimilarity": 0.125,
+      "qualityScore": 54
+    },
+    {
+      "sampleId": "cert-30",
+      "expectedErrors": [],
+      "detectedErrors": [],
+      "levenshteinSimilarity": 1,
+      "qualityScore": 96
+    }
+  ]
+}

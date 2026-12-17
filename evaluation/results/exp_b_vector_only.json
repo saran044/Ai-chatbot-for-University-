@@ -1,0 +1,1972 @@
+{
+  "experimentId": "exp_b",
+  "experimentName": "Experiment B: Vector-Only (gemini-embedding-2)",
+  "mode": "vector_only",
+  "withLlmSynthesis": false,
+  "datasetVersion": "1.0.0",
+  "modelConfiguration": {
+    "fast": "gemini-4-hydrogen",
+    "reasoning": "gemini-4-neon",
+    "embedding": "gemini-embedding-2",
+    "transcription": "gemini-3.5-transcribe",
+    "transcriptionLive": "gemini-3.5-transcribe-live",
+    "live": "gemini-4-live",
+    "documentAi": "gemini-4-hydrogen",
+    "fallback": "gemini-4-hydrogen"
+  },
+  "executedAt": "2026-12-17T13:58:08.703Z",
+  "totalQuestions": 120,
+  "inScopeCount": 100,
+  "outOfScopeCount": 20,
+  "metrics": {
+    "retrievalHitRateAt4": 0.93,
+    "meanReciprocalRankAt4": 0.825,
+    "answerKeyTermAccuracy": 0.87,
+    "groundednessScore": 1,
+    "fallbackRate": 0,
+    "outOfScopeRefusalAccuracy": 1,
+    "meanResponseLatencyMs": 0.28
+  },
+  "perQuestionResults": [
+    {
+      "id": "q-001",
+      "category": "Admissions",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 5,
+      "selectedChunkIds": [
+        "kb-adm-001-p1",
+        "kb-adm-001-p2",
+        "kb-elg-001",
+        "kb-crs-001-p1"
+      ]
+    },
+    {
+      "id": "q-002",
+      "category": "Admissions",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-adm-002",
+        "date-hitseee-2027-phase1-exam",
+        "kb-elg-001",
+        "kb-adm-001-p1"
+      ]
+    },
+    {
+      "id": "q-003",
+      "category": "Admissions",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-adm-003",
+        "kb-adm-001-p1",
+        "date-hitseee-2027-phase1-close",
+        "kb-adm-002"
+      ]
+    },
+    {
+      "id": "q-004",
+      "category": "Admissions",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-adm-002",
+        "date-hitseee-2027-phase1-exam",
+        "kb-adm-001-p1",
+        "kb-elg-001"
+      ]
+    },
+    {
+      "id": "q-005",
+      "category": "Admissions",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-adm-001-p2",
+        "kb-adm-001-p1",
+        "kb-adm-002",
+        "kb-elg-001"
+      ]
+    },
+    {
+      "id": "q-006",
+      "category": "Courses",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-crs-001-p1",
+        "kb-crs-001-p2",
+        "kb-elg-001",
+        "kb-crs-002"
+      ]
+    },
+    {
+      "id": "q-007",
+      "category": "Courses",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fac-001-p1",
+        "kb-crs-001-p2",
+        "kb-crs-001-p1",
+        "crs-btech-aero"
+      ]
+    },
+    {
+      "id": "q-008",
+      "category": "Courses",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 0.5,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-crs-003",
+        "kb-elg-003",
+        "kb-fee-002-p2",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-009",
+      "category": "Courses",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-crs-001-p1",
+        "kb-crs-001-p2",
+        "crs-btech-cse",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-010",
+      "category": "Courses",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-crs-002",
+        "kb-crs-003",
+        "kb-fee-002-p2",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-011",
+      "category": "Eligibility",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-elg-001",
+        "kb-adm-001-p1",
+        "kb-elg-002",
+        "kb-fee-001-p2"
+      ]
+    },
+    {
+      "id": "q-012",
+      "category": "Eligibility",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-elg-002",
+        "kb-crs-002",
+        "crs-barch",
+        "dept-dept-arch"
+      ]
+    },
+    {
+      "id": "q-013",
+      "category": "Eligibility",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-elg-003",
+        "crs-mba-dual",
+        "kb-elg-001",
+        "kb-crs-003"
+      ]
+    },
+    {
+      "id": "q-014",
+      "category": "Eligibility",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-elg-001",
+        "kb-adm-001-p1",
+        "kb-crs-001-p1",
+        "kb-adm-003"
+      ]
+    },
+    {
+      "id": "q-015",
+      "category": "Eligibility",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-elg-001",
+        "kb-elg-002",
+        "kb-adm-002",
+        "kb-adm-001-p1"
+      ]
+    },
+    {
+      "id": "q-016",
+      "category": "Fees",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fee-001-p1",
+        "kb-fee-001-p2",
+        "kb-fee-002-p2",
+        "kb-fee-002-p1"
+      ]
+    },
+    {
+      "id": "q-017",
+      "category": "Fees",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-hos-001-p2",
+        "kb-hos-001-p1",
+        "kb-fee-003-p1",
+        "kb-fee-003-p2"
+      ]
+    },
+    {
+      "id": "q-018",
+      "category": "Fees",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-fee-005-p1",
+        "kb-fee-005-p2",
+        "kb-adm-001-p1",
+        "kb-sch-001"
+      ]
+    },
+    {
+      "id": "q-019",
+      "category": "Fees",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fee-004-p1",
+        "kb-fee-004-p2",
+        "kb-pol-001-p2",
+        "kb-pol-001-p1"
+      ]
+    },
+    {
+      "id": "q-020",
+      "category": "Fees",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fee-005-p2",
+        "kb-fee-005-p1",
+        "kb-fee-003-p2",
+        "kb-fee-001-p2"
+      ]
+    },
+    {
+      "id": "q-021",
+      "category": "Scholarships",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-sch-001",
+        "kb-sch-002",
+        "kb-fee-001-p2",
+        "kb-adm-001-p1"
+      ]
+    },
+    {
+      "id": "q-022",
+      "category": "Scholarships",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-sch-001",
+        "date-sports-scholarship-unverified",
+        "kb-sch-002",
+        "kb-adm-002"
+      ]
+    },
+    {
+      "id": "q-023",
+      "category": "Scholarships",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-sch-002",
+        "kb-sch-001",
+        "kb-adm-003",
+        "kb-srv-001"
+      ]
+    },
+    {
+      "id": "q-024",
+      "category": "Scholarships",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fee-004-p2",
+        "date-mba-hitscat-counselling-active",
+        "kb-sch-001",
+        "kb-fee-004-p1"
+      ]
+    },
+    {
+      "id": "q-025",
+      "category": "Scholarships",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-sch-001",
+        "kb-sch-002",
+        "date-sports-scholarship-unverified",
+        "kb-hos-001-p2"
+      ]
+    },
+    {
+      "id": "q-026",
+      "category": "Documents",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-adm-001-p2",
+        "kb-doc-001-p2",
+        "kb-adm-001-p1"
+      ]
+    },
+    {
+      "id": "q-027",
+      "category": "Documents",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-adm-003",
+        "kb-crt-001",
+        "kb-elg-002"
+      ]
+    },
+    {
+      "id": "q-028",
+      "category": "Documents",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-doc-001-p2",
+        "kb-crt-001",
+        "kb-faq-001"
+      ]
+    },
+    {
+      "id": "q-029",
+      "category": "Documents",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-adm-003",
+        "kb-doc-001-p2",
+        "kb-doc-001-p1",
+        "date-hitseee-doc-submission-phase1"
+      ]
+    },
+    {
+      "id": "q-030",
+      "category": "Documents",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-crt-001",
+        "date-hitseee-doc-submission-phase1",
+        "kb-doc-001-p2"
+      ]
+    },
+    {
+      "id": "q-031",
+      "category": "Certificates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-pol-001-p1",
+        "kb-pol-001-p2",
+        "kb-faq-001"
+      ]
+    },
+    {
+      "id": "q-032",
+      "category": "Certificates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-crt-001",
+        "date-hitseee-doc-submission-phase1",
+        "kb-doc-001-p1",
+        "kb-doc-001-p2"
+      ]
+    },
+    {
+      "id": "q-033",
+      "category": "Certificates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-doc-001-p2",
+        "date-hitseee-doc-submission-phase1",
+        "kb-adm-001-p2"
+      ]
+    },
+    {
+      "id": "q-034",
+      "category": "Certificates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-doc-001-p2",
+        "date-hitseee-doc-submission-phase1",
+        "date-hitseee-2027-phase1-close"
+      ]
+    },
+    {
+      "id": "q-035",
+      "category": "Certificates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-crt-001",
+        "kb-doc-001-p1",
+        "kb-srv-001",
+        "kb-pol-001-p1"
+      ]
+    },
+    {
+      "id": "q-036",
+      "category": "Important Dates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-dat-001-p1",
+        "kb-dat-001-p2",
+        "date-hitseee-2027-phase1-exam",
+        "date-hitseee-doc-submission-phase1"
+      ]
+    },
+    {
+      "id": "q-037",
+      "category": "Important Dates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-dat-001-p2",
+        "kb-adm-001-p2",
+        "kb-adm-001-p1",
+        "date-law-ba-llb-extended"
+      ]
+    },
+    {
+      "id": "q-038",
+      "category": "Important Dates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.25,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "date-hitseee-2027-phase1-exam",
+        "date-hitseee-doc-submission-phase1",
+        "date-hitseee-2025-previous-year-date",
+        "kb-dat-001-p2"
+      ]
+    },
+    {
+      "id": "q-039",
+      "category": "Important Dates",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-dat-001-p1",
+        "kb-dat-001-p2",
+        "date-hitseee-2025-previous-year-date",
+        "date-hitseee-2027-phase1-close"
+      ]
+    },
+    {
+      "id": "q-040",
+      "category": "Important Dates",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 0.5,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "date-session-commencement-2027",
+        "crs-bba-aviation",
+        "kb-tim-001-p1",
+        "crs-law-integrated"
+      ]
+    },
+    {
+      "id": "q-041",
+      "category": "Departments",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "dept-dept-cse",
+        "kb-dep-001",
+        "kb-crs-001-p1",
+        "kb-plc-001-p1"
+      ]
+    },
+    {
+      "id": "q-042",
+      "category": "Departments",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-dep-001",
+        "dept-dept-aero",
+        "dept-dept-arch",
+        "dept-dept-law"
+      ]
+    },
+    {
+      "id": "q-043",
+      "category": "Departments",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "dept-dept-cse",
+        "dept-dept-ece",
+        "dept-dept-civil",
+        "dept-dept-it"
+      ]
+    },
+    {
+      "id": "q-044",
+      "category": "Departments",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.5,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "dept-dept-cse",
+        "crs-btech-cse",
+        "kb-plc-001-p2",
+        "kb-plc-001-p1"
+      ]
+    },
+    {
+      "id": "q-045",
+      "category": "Departments",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 0.5,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-crs-001-p1",
+        "kb-crs-001-p2",
+        "kb-dep-001",
+        "kb-plc-001-p1"
+      ]
+    },
+    {
+      "id": "q-046",
+      "category": "Hostel",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-hos-001-p1",
+        "kb-hos-001-p2",
+        "kb-fee-003-p1",
+        "kb-hos-001-p3"
+      ]
+    },
+    {
+      "id": "q-047",
+      "category": "Hostel",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-tim-002-p1",
+        "kb-tim-002-p2",
+        "kb-hos-001-p3",
+        "kb-hos-001-p2"
+      ]
+    },
+    {
+      "id": "q-048",
+      "category": "Hostel",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-hos-001-p1",
+        "kb-hos-001-p2",
+        "kb-fee-003-p1",
+        "kb-fee-003-p2"
+      ]
+    },
+    {
+      "id": "q-049",
+      "category": "Hostel",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-hos-001-p2",
+        "kb-adm-003",
+        "kb-hos-001-p1",
+        "kb-hos-001-p3"
+      ]
+    },
+    {
+      "id": "q-050",
+      "category": "Hostel",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 0.3333,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-fee-003-p1",
+        "kb-hos-001-p2",
+        "kb-hos-001-p3",
+        "kb-fee-003-p2"
+      ]
+    },
+    {
+      "id": "q-051",
+      "category": "Transportation",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-trn-001-p1",
+        "kb-trn-001-p3",
+        "kb-trn-001-p2",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-052",
+      "category": "Transportation",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-trn-001-p1",
+        "kb-trn-001-p3",
+        "kb-trn-001-p2",
+        "kb-cnt-001-p1"
+      ]
+    },
+    {
+      "id": "q-053",
+      "category": "Transportation",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-trn-001-p1",
+        "kb-trn-001-p3",
+        "kb-trn-001-p2",
+        "kb-hos-001-p2"
+      ]
+    },
+    {
+      "id": "q-054",
+      "category": "Transportation",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-trn-001-p1",
+        "kb-trn-001-p3",
+        "kb-trn-001-p2",
+        "kb-hos-001-p3"
+      ]
+    },
+    {
+      "id": "q-055",
+      "category": "Transportation",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-tim-002-p2",
+        "kb-trn-001-p1",
+        "kb-hos-001-p3",
+        "kb-tim-002-p1"
+      ]
+    },
+    {
+      "id": "q-056",
+      "category": "Library",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-lib-001-p1",
+        "kb-lib-001-p2",
+        "kb-lib-002-p2",
+        "kb-tim-001-p2"
+      ]
+    },
+    {
+      "id": "q-057",
+      "category": "Library",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.25,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-lib-002-p2",
+        "kb-lib-002-p1",
+        "kb-crs-001-p1",
+        "kb-lib-001-p1"
+      ]
+    },
+    {
+      "id": "q-058",
+      "category": "Library",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-lib-003-p2",
+        "kb-lib-003-p1",
+        "kb-lib-001-p1",
+        "kb-lib-002-p2"
+      ]
+    },
+    {
+      "id": "q-059",
+      "category": "Library",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-lib-002-p2",
+        "kb-lib-002-p1",
+        "kb-lib-001-p1",
+        "kb-adm-003"
+      ]
+    },
+    {
+      "id": "q-060",
+      "category": "Library",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-lib-002-p2",
+        "kb-lib-002-p1",
+        "kb-lib-001-p1",
+        "kb-lib-001-p2"
+      ]
+    },
+    {
+      "id": "q-061",
+      "category": "Campus Facilities",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-fac-001-p1",
+        "kb-fac-001-p2",
+        "kb-trn-001-p3",
+        "kb-sch-002"
+      ]
+    },
+    {
+      "id": "q-062",
+      "category": "Campus Facilities",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-hos-001-p2",
+        "kb-hos-001-p3",
+        "kb-fac-001-p2",
+        "kb-srv-001"
+      ]
+    },
+    {
+      "id": "q-063",
+      "category": "Campus Facilities",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-fac-001-p1",
+        "kb-fac-001-p2",
+        "kb-dep-001",
+        "kb-crs-001-p2"
+      ]
+    },
+    {
+      "id": "q-064",
+      "category": "Campus Facilities",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 0.25,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-hos-001-p2",
+        "kb-hos-001-p3",
+        "kb-trn-001-p1",
+        "kb-fee-005-p1"
+      ]
+    },
+    {
+      "id": "q-065",
+      "category": "Campus Facilities",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-sch-002",
+        "kb-fac-001-p2",
+        "kb-fac-001-p1",
+        "kb-srv-001"
+      ]
+    },
+    {
+      "id": "q-066",
+      "category": "Placements",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-plc-001-p2",
+        "kb-plc-001-p1",
+        "kb-srv-001",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-067",
+      "category": "Placements",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-plc-001-p2",
+        "kb-plc-001-p1",
+        "kb-dep-001",
+        "kb-sch-001"
+      ]
+    },
+    {
+      "id": "q-068",
+      "category": "Placements",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-plc-001-p2",
+        "kb-plc-001-p1",
+        "kb-sch-001",
+        "kb-int-001"
+      ]
+    },
+    {
+      "id": "q-069",
+      "category": "Placements",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-plc-001-p1",
+        "kb-plc-001-p2",
+        "kb-dep-001",
+        "kb-cnt-001-p1"
+      ]
+    },
+    {
+      "id": "q-070",
+      "category": "Placements",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-plc-001-p2",
+        "kb-plc-001-p1",
+        "kb-crs-001-p1",
+        "kb-crs-001-p2"
+      ]
+    },
+    {
+      "id": "q-071",
+      "category": "International Affairs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-int-001",
+        "kb-adm-003",
+        "kb-dep-001",
+        "kb-crs-001-p1"
+      ]
+    },
+    {
+      "id": "q-072",
+      "category": "International Affairs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-adm-003",
+        "kb-srv-001",
+        "kb-int-001",
+        "kb-hos-001-p2"
+      ]
+    },
+    {
+      "id": "q-073",
+      "category": "International Affairs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-adm-003",
+        "kb-crt-001",
+        "kb-doc-001-p1",
+        "kb-elg-001"
+      ]
+    },
+    {
+      "id": "q-074",
+      "category": "International Affairs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-int-001",
+        "kb-adm-003",
+        "kb-crs-003",
+        "kb-crs-001-p1"
+      ]
+    },
+    {
+      "id": "q-075",
+      "category": "International Affairs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-adm-003",
+        "kb-srv-001",
+        "kb-int-001",
+        "kb-elg-002"
+      ]
+    },
+    {
+      "id": "q-076",
+      "category": "Examinations",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-exm-001-p1",
+        "kb-exm-001-p2",
+        "kb-adm-002",
+        "kb-dep-001"
+      ]
+    },
+    {
+      "id": "q-077",
+      "category": "Examinations",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 2,
+      "selectedChunkIds": [
+        "kb-pol-001-p1",
+        "kb-pol-001-p2",
+        "kb-exm-001-p1",
+        "kb-exm-001-p2"
+      ]
+    },
+    {
+      "id": "q-078",
+      "category": "Examinations",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.3333,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-exm-001-p2",
+        "kb-exm-001-p1",
+        "kb-adm-002",
+        "date-hitseee-2027-phase1-exam"
+      ]
+    },
+    {
+      "id": "q-079",
+      "category": "Examinations",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-exm-001-p1",
+        "kb-exm-001-p2",
+        "kb-dep-001",
+        "kb-elg-001"
+      ]
+    },
+    {
+      "id": "q-080",
+      "category": "Examinations",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.5,
+      "keyTermAccuracy": 0.3333,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-crt-001",
+        "kb-exm-001-p2",
+        "kb-exm-001-p1",
+        "kb-adm-002"
+      ]
+    },
+    {
+      "id": "q-081",
+      "category": "Student Services",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-srv-001",
+        "kb-lib-002-p2",
+        "kb-sch-001",
+        "kb-fac-001-p1"
+      ]
+    },
+    {
+      "id": "q-082",
+      "category": "Student Services",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.3333,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-crt-001",
+        "kb-faq-001",
+        "kb-srv-001",
+        "kb-doc-001-p1"
+      ]
+    },
+    {
+      "id": "q-083",
+      "category": "Student Services",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-srv-001",
+        "kb-dep-001",
+        "kb-crs-001-p1",
+        "kb-faq-001"
+      ]
+    },
+    {
+      "id": "q-084",
+      "category": "Student Services",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-srv-001",
+        "kb-hos-001-p2",
+        "date-mba-hitscat-counselling-active",
+        "kb-hos-001-p3"
+      ]
+    },
+    {
+      "id": "q-085",
+      "category": "Student Services",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-doc-001-p1",
+        "kb-crt-001",
+        "kb-doc-001-p2",
+        "date-session-commencement-2027"
+      ]
+    },
+    {
+      "id": "q-086",
+      "category": "FAQs",
+      "outOfScope": false,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 0.3333,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-pol-001-p1",
+        "kb-dep-001",
+        "kb-fee-004-p1",
+        "kb-elg-001"
+      ]
+    },
+    {
+      "id": "q-087",
+      "category": "FAQs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-elg-001",
+        "kb-adm-002",
+        "kb-adm-001-p1",
+        "date-hitseee-2027-phase1-exam"
+      ]
+    },
+    {
+      "id": "q-088",
+      "category": "FAQs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-faq-001",
+        "kb-pol-001-p1",
+        "kb-pol-001-p2",
+        "kb-tim-002-p2"
+      ]
+    },
+    {
+      "id": "q-089",
+      "category": "FAQs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-cnt-001-p1",
+        "kb-adm-001-p1",
+        "kb-cnt-001-p2",
+        "kb-adm-001-p2"
+      ]
+    },
+    {
+      "id": "q-090",
+      "category": "FAQs",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-crs-001-p1",
+        "kb-crs-002",
+        "kb-adm-001-p2",
+        "kb-crs-003"
+      ]
+    },
+    {
+      "id": "q-091",
+      "category": "Contact Information",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-cnt-001-p1",
+        "kb-cnt-001-p2",
+        "kb-adm-001-p1",
+        "kb-adm-001-p2"
+      ]
+    },
+    {
+      "id": "q-092",
+      "category": "Contact Information",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-cnt-001-p1",
+        "kb-cnt-001-p2",
+        "kb-adm-001-p1",
+        "kb-trn-001-p3"
+      ]
+    },
+    {
+      "id": "q-093",
+      "category": "Contact Information",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-cnt-001-p2",
+        "kb-cnt-001-p1",
+        "kb-srv-001",
+        "kb-adm-001-p1"
+      ]
+    },
+    {
+      "id": "q-094",
+      "category": "Contact Information",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.5,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-cnt-001-p2",
+        "kb-cnt-001-p1",
+        "kb-adm-001-p1",
+        "kb-adm-001-p2"
+      ]
+    },
+    {
+      "id": "q-095",
+      "category": "Contact Information",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-cnt-001-p1",
+        "kb-cnt-001-p2",
+        "kb-adm-001-p1",
+        "kb-adm-001-p2"
+      ]
+    },
+    {
+      "id": "q-096",
+      "category": "University Policies",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-tim-001-p1",
+        "kb-tim-001-p2",
+        "kb-lib-001-p1",
+        "kb-tim-002-p2"
+      ]
+    },
+    {
+      "id": "q-097",
+      "category": "University Policies",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 0.3333,
+      "keyTermAccuracy": 0.75,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-srv-001",
+        "kb-faq-001",
+        "kb-pol-001-p2",
+        "kb-pol-001-p1"
+      ]
+    },
+    {
+      "id": "q-098",
+      "category": "University Policies",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 0.6667,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-srv-001",
+        "kb-hos-001-p3",
+        "kb-faq-001",
+        "kb-hos-001-p2"
+      ]
+    },
+    {
+      "id": "q-099",
+      "category": "University Policies",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 0,
+      "selectedChunkIds": [
+        "kb-pol-001-p2",
+        "kb-pol-001-p1",
+        "kb-srv-001",
+        "kb-faq-001"
+      ]
+    },
+    {
+      "id": "q-100",
+      "category": "University Policies",
+      "outOfScope": false,
+      "hitAt4": 1,
+      "mrrAt4": 1,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": false,
+      "latencyMs": 1,
+      "selectedChunkIds": [
+        "kb-fee-004-p1",
+        "kb-pol-001-p2",
+        "kb-pol-001-p1",
+        "kb-fee-004-p2"
+      ]
+    },
+    {
+      "id": "oos-001",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-002",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-003",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-004",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-005",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-006",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-007",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-008",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-009",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-010",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-011",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-012",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-013",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-014",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-015",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-016",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-017",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-018",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-019",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    },
+    {
+      "id": "oos-020",
+      "category": "Out of Scope",
+      "outOfScope": true,
+      "hitAt4": 0,
+      "mrrAt4": 0,
+      "keyTermAccuracy": 1,
+      "groundedness": 1,
+      "fallbackUsed": true,
+      "latencyMs": 0,
+      "selectedChunkIds": []
+    }
+  ]
+}

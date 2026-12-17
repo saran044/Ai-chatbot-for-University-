@@ -1,0 +1,73 @@
+{
+  "name": "HITS AI Admission Assistant",
+  "short_name": "HITS AI",
+  "description": "Official AI Admission Assistant, Academic Calendar & Department Portal for Hindustan Institute of Technology and Science (HITS), Chennai.",
+  "id": "com.hindustanuniv.hitsaiadmission",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui", "browser"],
+  "background_color": "#0B2545",
+  "theme_color": "#0B2545",
+  "orientation": "any",
+  "lang": "en-US",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI Admission Assistant",
+      "short_name": "AI Chat",
+      "description": "Chat with Gemini RAG AI about fees, eligibility and admissions",
+      "url": "/#assistant",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Academic Calendar & Exams",
+      "short_name": "Calendar",
+      "description": "Department reopening, CAT exams and COE schedules",
+      "url": "/#department-academic-calendar",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Explore Degree Programs",
+      "short_name": "Programs",
+      "description": "Explore 60+ B.Tech, M.Tech, MBA, Law and Aviation degrees",
+      "url": "/#courses",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Track Application Status",
+      "short_name": "Track App",
+      "description": "Check real-time application status and counseling calls",
+      "url": "/#tracker",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.hindustanuniv.hitsaiadmission",
+      "url": "https://play.google.com/store/apps/details?id=com.hindustanuniv.hitsaiadmission"
+    }
+  ],
+  "prefer_related_applications": false
+}

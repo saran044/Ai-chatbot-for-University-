@@ -1,0 +1,4 @@
+experiment_id,experiment_name,retrieval_mode,with_llm_synthesis,dataset_version,total_questions,retrieval_hit_rate_at_4,mrr_at_4,answer_key_term_accuracy,groundedness_score,fallback_rate,out_of_scope_refusal_accuracy,mean_latency_ms,executed_at
+exp_a,"Experiment A: Keyword-Only (Okapi BM25)",keyword_only,false,1.0.0,120,0.87,0.775,0.8575,1,0,1,0.47,2026-12-17T13:58:08.636Z
+exp_b,"Experiment B: Vector-Only (gemini-embedding-2)",vector_only,false,1.0.0,120,0.93,0.825,0.87,1,0,1,0.28,2026-12-17T13:58:08.703Z
+exp_c,"Experiment C: Hybrid + Rerank (8->4)",hybrid_rerank,false,1.0.0,120,0.9,0.7733,0.8708,1,0,1,0.5,2026-12-17T13:58:08.788Z

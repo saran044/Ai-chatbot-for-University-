@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Inquiries submitted by prospective students/parents
+    match /admission_inquiries/{inquiryId} {
+      allow read: if true;
+      allow create: if true;
+      allow update, delete: if false;
+    }
+    // Saved chat sessions / questions
+    match /chat_sessions/{sessionId} {
+      allow read, write: if true;
+    }
+    // General read access for verified resources
+    match /{document=**} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

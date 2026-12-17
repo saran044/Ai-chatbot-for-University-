@@ -1,0 +1,246 @@
+{
+  "datasetVersion": "1.0.0",
+  "description": "30 strictly synthetic admission certificate validation samples (clean + seeded errors: wrong name, wrong DOB, blurry scan, missing seal, missing signature, wrong aggregate marks). Zero real student PII.",
+  "samples": [
+    {
+      "sampleId": "cert-01",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Aarav Karthik", "dateOfBirth": "2008-03-15", "declaredPercentage": 91.2 },
+      "extraction": { "name": "Aarav Karthik", "dob": "2008-03-15", "marks": "456 / 500 (91.2%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN10-2024-0011" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-02",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Divya Bharathi S", "dateOfBirth": "2007-08-22", "declaredPercentage": 88.5 },
+      "extraction": { "name": "Divya Bharathi S", "dob": "2007-08-22", "marks": "531 / 600 (88.5%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-1024" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-03",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Pranav Subramanian", "dateOfBirth": "2008-01-19", "declaredPercentage": 84.0 },
+      "extraction": { "name": "Rohan Deshmukh", "dob": "2008-01-19", "marks": "420 / 500 (84.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "CBSE-10-4412" },
+      "expectedErrors": ["Name Mismatch With Application Profile"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-04",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Meenakshi Sundaram", "dateOfBirth": "2007-11-04", "declaredPercentage": 93.0 },
+      "extraction": { "name": "Meenakshi Sundaram", "dob": "2006-02-14", "marks": "558 / 600 (93.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-8831" },
+      "expectedErrors": ["Date of Birth (DOB) Mismatch"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-05",
+      "category": "Transfer Certificate (TC)",
+      "profile": { "fullName": "Vikramaditya Rao", "dateOfBirth": "2007-05-10", "declaredPercentage": 78.0 },
+      "extraction": { "name": "Vikramaditya Rao", "dob": "2007-05-10", "marks": "78.0%", "seal_present": true, "signature_present": true, "blur_ok": false, "roll_number": "TC-9081" },
+      "expectedErrors": ["Blurry / Low Resolution Scan"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-06",
+      "category": "Transfer Certificate (TC)",
+      "profile": { "fullName": "Ananya Krishnan", "dateOfBirth": "2007-09-29", "declaredPercentage": 90.0 },
+      "extraction": { "name": "Ananya Krishnan", "dob": "2007-09-29", "marks": "90.0%", "seal_present": false, "signature_present": true, "blur_ok": true, "roll_number": "TC-5519" },
+      "expectedErrors": ["Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-07",
+      "category": "Conduct / Character / Bonafide Certificate",
+      "profile": { "fullName": "Harishankar Menon", "dateOfBirth": "2007-12-03", "declaredPercentage": 82.0 },
+      "extraction": { "name": "Harishankar Menon", "dob": "2007-12-03", "marks": "82.0%", "seal_present": true, "signature_present": false, "blur_ok": true, "roll_number": "CC-3109" },
+      "expectedErrors": ["Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-08",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Kavya Narayanan", "dateOfBirth": "2007-04-17", "declaredPercentage": 95.0 },
+      "extraction": { "name": "Kavya Narayanan", "dob": "2007-04-17", "marks": "438 / 600 (73.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-7740" },
+      "expectedErrors": ["Cross-Document Inconsistency"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-09",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Siddharth Venkatesh", "dateOfBirth": "2008-06-21", "declaredPercentage": 89.4 },
+      "extraction": { "name": "Siddharth Venkatesh", "dob": "2008-06-21", "marks": "447 / 500 (89.4%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "CBSE-10-1920" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-10",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Nithya Srinivasan", "dateOfBirth": "2007-02-28", "declaredPercentage": 86.2 },
+      "extraction": { "name": "Karthikeyan Balasubramanian", "dob": "2007-02-28", "marks": "517 / 600 (86.2%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-3342" },
+      "expectedErrors": ["Name Mismatch With Application Profile"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-11",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Raghavendra Prasad", "dateOfBirth": "2008-07-09", "declaredPercentage": 79.6 },
+      "extraction": { "name": "Raghavendra Prasad", "dob": "2008-07-09", "marks": "398 / 500 (79.6%)", "seal_present": false, "signature_present": false, "blur_ok": false, "roll_number": "ICSE-10-8112" },
+      "expectedErrors": ["Blurry / Low Resolution Scan", "Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-12",
+      "category": "Migration Certificate",
+      "profile": { "fullName": "Tanvi Deshpande", "dateOfBirth": "2007-10-11", "declaredPercentage": 81.5 },
+      "extraction": { "name": "Tanvi Deshpande", "dob": "2007-10-11", "marks": "81.5%", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "MIG-2025-994" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-13",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Gokulakrishnan M", "dateOfBirth": "2007-01-25", "declaredPercentage": 92.0 },
+      "extraction": { "name": "Gokulakrishnan M", "dob": "2006-11-25", "marks": "552 / 600 (92.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-6521" },
+      "expectedErrors": ["Date of Birth (DOB) Mismatch"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-14",
+      "category": "Community / Caste Certificate",
+      "profile": { "fullName": "Lakshmi Priya R", "dateOfBirth": "2007-09-08", "declaredPercentage": 85.0 },
+      "extraction": { "name": "Lakshmi Priya R", "dob": "2007-09-08", "marks": "85.0%", "seal_present": false, "signature_present": true, "blur_ok": true, "roll_number": "TNREV-2024-332" },
+      "expectedErrors": ["Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-15",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Arjun Chakravarthy", "dateOfBirth": "2007-03-30", "declaredPercentage": 74.5 },
+      "extraction": { "name": "Arjun Chakravarthy", "dob": "2007-03-30", "marks": "360 / 600 (60.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-4410" },
+      "expectedErrors": ["Cross-Document Inconsistency"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-16",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Shruti Iyer", "dateOfBirth": "2008-05-02", "declaredPercentage": 94.8 },
+      "extraction": { "name": "Shruti Iyer", "dob": "2008-05-02", "marks": "474 / 500 (94.8%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "CBSE-10-9004" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-17",
+      "category": "Transfer Certificate (TC)",
+      "profile": { "fullName": "Mohammed Irfan K", "dateOfBirth": "2007-07-16", "declaredPercentage": 80.0 },
+      "extraction": { "name": "Mohammed Irfan K", "dob": "2007-07-16", "marks": "80.0%", "seal_present": true, "signature_present": false, "blur_ok": false, "roll_number": "TC-7721" },
+      "expectedErrors": ["Blurry / Low Resolution Scan", "Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-18",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Deepika Padmanabhan", "dateOfBirth": "2007-12-12", "declaredPercentage": 87.3 },
+      "extraction": { "name": "Deepika Padmanabhan", "dob": "2007-12-12", "marks": "524 / 600 (87.33%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-1193" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-19",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Nandini Natarajan", "dateOfBirth": "2008-04-14", "declaredPercentage": 83.2 },
+      "extraction": { "name": "Suresh Kumar P", "dob": "2008-04-14", "marks": "416 / 500 (83.2%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN10-2024-5632" },
+      "expectedErrors": ["Name Mismatch With Application Profile"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-20",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Varun Rajagopal", "dateOfBirth": "2007-06-06", "declaredPercentage": 91.0 },
+      "extraction": { "name": "Varun Rajagopal", "dob": "2007-06-06", "marks": "546 / 600 (91.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "CBSE-12-3029" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-21",
+      "category": "Conduct / Character / Bonafide Certificate",
+      "profile": { "fullName": "Keerthana Murugan", "dateOfBirth": "2007-08-19", "declaredPercentage": 76.5 },
+      "extraction": { "name": "Keerthana Murugan", "dob": "2007-08-19", "marks": "76.5%", "seal_present": false, "signature_present": false, "blur_ok": true, "roll_number": "BON-2025-114" },
+      "expectedErrors": ["Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-22",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Abhishek Jayakumar", "dateOfBirth": "2007-11-23", "declaredPercentage": 88.0 },
+      "extraction": { "name": "Abhishek Jayakumar", "dob": "2007-11-23", "marks": "450 / 600 (75.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-2218" },
+      "expectedErrors": ["Cross-Document Inconsistency"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-23",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Pooja Chandrasekhar", "dateOfBirth": "2008-02-07", "declaredPercentage": 90.4 },
+      "extraction": { "name": "Pooja Chandrasekhar", "dob": "2008-02-07", "marks": "452 / 500 (90.4%)", "seal_present": true, "signature_present": true, "blur_ok": false, "roll_number": "TN10-2024-8812" },
+      "expectedErrors": ["Blurry / Low Resolution Scan"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-24",
+      "category": "Sports / Achievement Certificate",
+      "profile": { "fullName": "Ashwin Thangavelu", "dateOfBirth": "2007-01-05", "declaredPercentage": 72.0 },
+      "extraction": { "name": "Ashwin Thangavelu", "dob": "2007-01-05", "marks": "72.0%", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TNSDAT-2024-41" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-25",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Sneha Parameswaran", "dateOfBirth": "2007-10-01", "declaredPercentage": 85.6 },
+      "extraction": { "name": "Sneha Parameswaran", "dob": "2005-10-01", "marks": "514 / 600 (85.67%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "ICSE-12-4490" },
+      "expectedErrors": ["Date of Birth (DOB) Mismatch"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-26",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Bala Vigneshwaran", "dateOfBirth": "2008-03-27", "declaredPercentage": 81.0 },
+      "extraction": { "name": "Bala Vigneshwaran", "dob": "2008-03-27", "marks": "405 / 500 (81.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN10-2024-7201" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-27",
+      "category": "Migration Certificate",
+      "profile": { "fullName": "Revathi Gopalan", "dateOfBirth": "2007-05-18", "declaredPercentage": 79.0 },
+      "extraction": { "name": "Revathi Gopalan", "dob": "2007-05-18", "marks": "79.0%", "seal_present": true, "signature_present": false, "blur_ok": true, "roll_number": "CBSE-MIG-771" },
+      "expectedErrors": ["Missing Statutory Signature or Seal"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-28",
+      "category": "Class 12 / HSC Marksheet",
+      "profile": { "fullName": "Dineshwar K", "dateOfBirth": "2007-07-31", "declaredPercentage": 96.0 },
+      "extraction": { "name": "Dineshwar K", "dob": "2007-07-31", "marks": "576 / 600 (96.0%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN12-2025-9991" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-29",
+      "category": "Class 10 / SSLC Marksheet",
+      "profile": { "fullName": "Aishwarya Mohan", "dateOfBirth": "2008-08-10", "declaredPercentage": 88.2 },
+      "extraction": { "name": "Priyadharshini V", "dob": "2006-01-11", "marks": "441 / 500 (88.2%)", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TN10-2024-3120" },
+      "expectedErrors": ["Name Mismatch With Application Profile", "Date of Birth (DOB) Mismatch"],
+      "expectedFieldCorrectCount": 6
+    },
+    {
+      "sampleId": "cert-30",
+      "category": "Transfer Certificate (TC)",
+      "profile": { "fullName": "Tarun Kumar V", "dateOfBirth": "2007-09-12", "declaredPercentage": 84.5 },
+      "extraction": { "name": "Tarun Kumar V", "dob": "2007-09-12", "marks": "84.5%", "seal_present": true, "signature_present": true, "blur_ok": true, "roll_number": "TC-2025-604" },
+      "expectedErrors": [],
+      "expectedFieldCorrectCount": 6
+    }
+  ]
+}

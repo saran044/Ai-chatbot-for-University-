@@ -1,0 +1,6 @@
+{
+  "name": "HITS AI Admission Assistant",
+  "description": "Official AI Admission Assistant and Academic Portal for Hindustan Institute of Technology and Science (HITS), Chennai, featuring real-time live auto-sync with hindustanuniv.ac.in, official university crest branding, admissions & programs directory, and Gemini RAG chatbot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

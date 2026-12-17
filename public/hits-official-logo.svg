@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- Text Paths for circular arched text -->
+    <!-- Top arc for KNOWLEDGE IS POWER -->
+    <path id="hitsKnowledgeArc" d="M 68 200 A 132 132 0 1 1 332 200" fill="none" />
+    <!-- Bottom arc for Estd 1985 -->
+    <path id="hitsEstdArc" d="M 105 200 A 95 95 0 0 0 295 200" fill="none" />
+
+    <!-- Clip path for the center sun disc -->
+    <clipPath id="centerCircleClip">
+      <circle cx="200" cy="200" r="68" />
+    </clipPath>
+  </defs>
+
+  <!-- 1. OUTER ORANGE COG / GEAR WHEEL (24 Teeth) -->
+  <path
+    d="
+      M 200 6 
+      L 207 6 L 210 24 L 223 26 L 235 12 L 243 17 L 241 35 L 253 39 L 268 28 L 275 34 L 268 51 L 278 57 L 295 49 L 301 57 L 289 71 L 297 79 L 316 75 L 320 84 L 304 96 L 309 106 L 329 105 L 331 115 L 311 124 L 313 135 L 334 139 L 334 149 L 311 154 L 308 165 L 329 173 L 326 183 L 303 184 L 298 194 L 318 205 L 313 215 L 292 211 L 284 221 L 302 235 L 294 243 L 275 235 L 265 244 L 280 260 L 271 268 L 254 255 L 243 263 L 253 281 L 242 288 L 228 271 L 217 277 L 222 297 L 210 302 L 200 283 L 189 302 L 178 297 L 183 277 L 172 271 L 158 288 L 147 281 L 157 263 L 146 255 L 129 268 L 120 260 L 135 244 L 125 235 L 106 243 L 98 235 L 116 221 L 108 211 L 87 215 L 82 205 L 102 194 L 97 184 L 74 183 L 71 173 L 92 165 L 89 154 L 66 149 L 66 139 L 87 135 L 89 124 L 69 115 L 71 105 L 91 106 L 96 96 L 80 84 L 84 75 L 103 79 L 111 71 L 99 57 L 105 49 L 122 57 L 132 51 L 125 34 L 132 28 L 147 39 L 159 35 L 157 17 L 165 12 L 177 26 L 190 24 L 193 6 Z
+    "
+    transform="scale(1) translate(0, 0)"
+    fill="#F37021"
+    stroke="#D85C10"
+    stroke-width="1.5"
+  />
+
+  <!-- Clean Precise SVG Gear Wheel generated with polar math -->
+  <g transform="translate(200,200)">
+    <!-- Base Orange Solid Disc -->
+    <circle cx="0" cy="0" r="195" fill="#F37021" />
+
+    <!-- 24 Gear Teeth cutouts & outer boundary -->
+    <!-- Circular Leaf Laurel Wreath along the orange perimeter -->
+    <!-- Left Branch Leaves -->
+    <g fill="#FFFFFF">
+      <!-- Repeated Laurel Leaves around perimeter at r=162 -->
+      <g transform="rotate(-155)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-135)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-115)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-95)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-75)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-55)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      <g transform="rotate(-35)"><path d="M 0,-162 C -6,-154 0,-144 0,-144 C 0,-144 6,-154 0,-162 Z" /><path d="M -8,-158 C -14,-152 -10,-142 -10,-142 C -10,-142 -3,-150 -8,-158 Z" /></g>
+      
+      <!-- Right Branch Leaves -->
+      <g transform="rotate(155)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(135)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(115)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(95)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(75)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(55)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+      <g transform="rotate(35)"><path d="M 0,-162 C 6,-154 0,-144 0,-144 C 0,-144 -6,-154 0,-162 Z" /><path d="M 8,-158 C 14,-152 10,-142 10,-142 C 10,-142 3,-150 8,-158 Z" /></g>
+
+      <!-- Bottom Center 4-Petal Laurel Knot Ornament -->
+      <g transform="translate(0, 160)">
+        <circle cx="0" cy="0" r="3.5" fill="#FFFFFF" />
+        <path d="M 0,-9 C -3,-5 0,-1 0,-1 C 0,-1 3,-5 0,-9 Z" />
+        <path d="M 0,9 C -3,5 0,1 0,1 C 0,1 3,5 0,9 Z" />
+        <path d="M -9,0 C -5,-3 -1,0 -1,0 C -1,0 -5,3 -9,0 Z" />
+        <path d="M 9,0 C 5,-3 1,0 1,0 C 1,0 5,3 9,0 Z" />
+      </g>
+    </g>
+
+    <!-- Outer Ring Border of Green Circle -->
+    <circle cx="0" cy="0" r="135" fill="#000000" />
+    <circle cx="0" cy="0" r="133" fill="#FFFFFF" />
+    <circle cx="0" cy="0" r="130" fill="#008A45" />
+
+    <!-- Inner White Ring Border -->
+    <circle cx="0" cy="0" r="82" fill="#FFFFFF" />
+    <circle cx="0" cy="0" r="80" fill="#F37021" />
+
+    <!-- Center Rising Sun with Horizontal White Stripes -->
+    <g clip-path="url(#centerCircleClip)" transform="translate(-200,-200)">
+      <!-- Sun Rays: Horizontal White Bars across the upper half -->
+      <rect x="120" y="132" width="160" height="4" fill="#FFFFFF" />
+      <rect x="120" y="142" width="160" height="5" fill="#FFFFFF" />
+      <rect x="120" y="153" width="160" height="5.5" fill="#FFFFFF" />
+      <rect x="120" y="165" width="160" height="6" fill="#FFFFFF" />
+      <rect x="120" y="177" width="160" height="6.5" fill="#FFFFFF" />
+      <rect x="120" y="189" width="160" height="7" fill="#FFFFFF" />
+
+      <!-- Center India Map Silhouette in Crisp White -->
+      <path
+        d="
+          M 199 144
+          C 197 146, 194 148, 194 150
+          C 194 152, 192 153, 190 155
+          C 188 156, 186 158, 187 160
+          C 186 162, 183 163, 182 165
+          C 180 168, 177 169, 176 172
+          C 174 174, 172 176, 170 178
+          C 168 180, 166 182, 167 185
+          C 168 187, 172 188, 175 189
+          C 173 192, 171 194, 173 197
+          C 174 199, 177 201, 178 204
+          C 179 207, 180 211, 182 215
+          C 184 219, 186 224, 188 228
+          C 190 233, 193 238, 195 243
+          C 196 247, 198 250, 199 252
+          C 200 250, 202 245, 204 240
+          C 206 235, 208 230, 210 226
+          C 212 222, 215 218, 218 215
+          C 221 213, 224 211, 223 207
+          C 221 204, 217 202, 215 200
+          C 217 197, 221 195, 224 192
+          C 227 190, 231 188, 235 186
+          C 240 184, 245 183, 248 181
+          C 249 178, 246 175, 243 173
+          C 239 171, 235 170, 231 169
+          C 227 168, 224 167, 220 166
+          C 217 165, 214 162, 212 159
+          C 210 156, 207 153, 205 150
+          C 203 147, 201 144, 199 144
+          Z
+        "
+        fill="#FFFFFF"
+        stroke="#E2E8F0"
+        stroke-width="0.5"
+      />
+    </g>
+  </g>
+
+  <!-- Arched University Motto Typography: KNOWLEDGE IS POWER -->
+  <text fill="#FFFFFF" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="900" letter-spacing="2.8">
+    <textPath href="#hitsKnowledgeArc" startOffset="50%" text-anchor="middle">
+      KNOWLEDGE IS POWER
+    </textPath>
+  </text>
+
+  <!-- Arched Foundation Year: Estd 1985 -->
+  <text fill="#FFFFFF" font-family="'Arial', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">
+    <textPath href="#hitsEstdArc" startOffset="50%" text-anchor="middle">
+      Estd 1985
+    </textPath>
+  </text>
+</svg>
